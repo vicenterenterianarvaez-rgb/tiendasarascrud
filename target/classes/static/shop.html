@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tienda Sara</title>
+</head>
+
+<body>
+
+    <h1>Productos</h1>
+
+    <div th:each="product : ${products}">
+        <h3 th:text="${product.description}"></h3>
+        <img th:src="@{'/images/' + ${product.imageFileName}}" width="200">
+        <p th:text="'$' + ${product.price}"></p>
+    </div>
+
+</body>
+
+</html>
